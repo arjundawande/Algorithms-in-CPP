@@ -106,7 +106,7 @@ void findLargest(){
 	while(i<=filledIndex){
 		if(max < myarray[i]){
 			max = myarray[i];
-			pos = i;
+			pos = i+1;
 		}
 		i++;
 	}
