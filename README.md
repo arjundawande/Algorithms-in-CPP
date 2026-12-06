@@ -13,6 +13,8 @@ Includes the following algorithms that can be executed on the linear array
 > Includes a small help feature (can be accessed by typing 'h') that displays basically the same thing which is displayed in the beginning.
 > Type 'e' to exit the program.
 # Here are the screenshots of the program
-<img width="716" height="1320" alt="image1" src="https://github.com/user-attachments/assets/b4664a3a-6842-4dc0-b3a1-34a9dbdb74f5" />
-<img width="716" height="340" alt="image2" src="https://github.com/user-attachments/assets/d9dc8017-99dc-43aa-9df7-fe290f7c1ad5" />
+<img width="720" height="1390" alt="image" src="https://github.com/user-attachments/assets/744132e2-42ac-4c2d-a7d6-e00cb56b6be9" />
+<img width="720" height="429" alt="image" src="https://github.com/user-attachments/assets/8a1db0aa-e13d-4ec4-9142-51800b554af5" />
+
+
 
